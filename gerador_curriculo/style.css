@@ -1,0 +1,103 @@
+.topo { 
+  text-align: center; 
+
+}
+
+body { 
+  font-family: Arial; 
+  margin: 20px; 
+}
+
+#addHabilidades { 
+  width: 35rem;
+  height: 5rem;
+}
+
+form { 
+  max-width: 800px; 
+  margin: 0 auto; 
+  padding: 20px; 
+  border: 1px solid #ccc; 
+  border-radius: 5px; 
+}
+
+fieldset { 
+  border: 1px solid #ddd; 
+  padding: 10px; 
+  margin-bottom: 20px; 
+  border-radius: 5px; 
+}
+		
+legend { 
+  font-weight: bold; 
+  padding: 0 10px; 
+}
+		
+div { 
+  margin-bottom: 10px; 
+}
+		
+label { 
+  display: block; 
+  margin-bottom: 5px; 
+  font-weight: bold; 
+}
+		
+input[type="text"], select { 
+  width: 100%; 
+  padding: 8px; 
+  margin-bottom: 
+  10px; border: 1px solid #ccc; 
+  border-radius: 4px; 
+  box-sizing: border-box; 
+}
+
+.dados_p, .forms_acad, .qual_cursos { 
+  text-align: center; margin-bottom: 15px; 
+}
+
+.submit-btn { 
+  background-color: #4CAF50; 
+  color: white; 
+  padding: 10px 20px; 
+  border: none; 
+  border-radius: 4px; 
+  cursor: pointer; 
+  font-size: 16px; 
+}
+		
+.submit-btn:hover { 
+  background-color: #45a049; 
+}
+		
+.container-infos { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: flex-end; 
+}
+		
+.flex-item { 
+  flex: 1; 
+  margin: 0 10px; 
+}
+		
+.flex-item:first-child { 
+  margin-left: 0; 
+}
+		
+.flex-item:last-child { 
+  margin-right: 0; 
+}
+
+.botoes-dinamicos {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+.btn-remover {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  margin-top: 10px;
+}
