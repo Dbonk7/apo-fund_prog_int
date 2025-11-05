@@ -8,7 +8,7 @@
 
 	<body>
 		<header class="topo" style="display: flex; flex-direction: column; align-items: center;"> 
-			<img alt="Gerador de Currículo" src="logoclt.png" style="max-width: 150px;">
+			<!-- <img alt="Gerador de Currículo" src="logoclt.png" style="max-width: 150px;"> -->
 			<h1>Gerador de Currículo</h1>
 		</header>
 
@@ -175,3 +175,4 @@
 		</form>
 	</body>
 </html>
+
