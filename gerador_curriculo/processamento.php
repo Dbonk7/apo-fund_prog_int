@@ -168,11 +168,11 @@
                     foreach ($formacao_academica as $item) {
                         $statusCurso = isset($status_curso_map[$item['statusCurso']]) ? $status_curso_map[$item['statusCurso']] : 'Não Informado';
                         $html .= '
-                            <div class="section-content education-item">
-                                <strong>' . $item['curso'] . '</strong>
-                                <em> - ' . $item['instituicao'] . '</em>
-                                <p>' . $statusCurso . ' - Conclusão: ' . $item['anoConclusao'] . '</p>
-                            </div>';
+                        <div class="section-content education-item">
+                            <strong>' . $item['curso'] . '</strong>
+                            <em> - ' . $item['instituicao'] . '</em>
+                            <p>' . $statusCurso . ' - Conclusão: ' . $item['anoConclusao'] . '</p>
+                        </div>';
                     }
                 } else {
                     $html .= '<div class="section-content"><p>Nenhuma formação acadêmica informada.</p></div>';
@@ -182,11 +182,11 @@
                     $html .= '<h2>EXPERIÊNCIA PROFISSIONAL</h2>';
                     foreach ($experiencia_profissional as $item) {
                         $html .= '
-                            <div class="section-content experience-item">
-                                <strong>' . $item['empresaCargo'] . '</strong>
-                                <em> - ' . $item['empresa'] . ' (' . $item['empresaEntrada'] . ' - ' . $item['empresaSaida'] . ')</em>
-                                <p><strong>Principais Atividades:</strong> ' . $item['empresaAtividades'] . '</p>
-                            </div>';
+                        <div class="section-content experience-item">
+                            <strong>' . $item['empresaCargo'] . '</strong>
+                            <em> - ' . $item['empresa'] . ' (' . $item['empresaEntrada'] . ' - ' . $item['empresaSaida'] . ')</em>
+                            <p><strong>Principais Atividades:</strong> ' . $item['empresaAtividades'] . '</p>
+                        </div>';
                     }
                 }
 
@@ -194,20 +194,20 @@
                     $html .= '<h2>QUALIFICAÇÕES E CURSOS ADICIONAIS</h2>';
                     foreach ($qualificacoes_cursos as $item) {
                         $html .= '
-                            <div class="section-content experience-item">
-                                <strong>' . $item['addCurso'] . '</strong>
-                                <em> - ' . $item['addCursoLocal'] . '</em>
-                                <p>Conclusão: ' . $item['addCursoano'] . '</p>
-                            </div>';
+                        <div class="section-content experience-item">
+                            <strong>' . $item['addCurso'] . '</strong>
+                            <em> - ' . $item['addCursoLocal'] . '</em>
+                            <p>Conclusão: ' . $item['addCursoano'] . '</p>
+                        </div>';
                     }
                 }
 
                 if (!empty($addHabilidades)) {
                     $html .= '
-                            <h2>HABILIDADES E CONHECIMENTOS ADICIONAIS</h2>
-                            <div class="section-content">
-                                <strong>' . $addHabilidades . '</strong>
-                            </div>';
+                    <h2>HABILIDADES E CONHECIMENTOS ADICIONAIS</h2>
+                    <div class="section-content">
+                        <strong>' . $addHabilidades . '</strong>
+                    </div>';
                 }
 
                 $html .= '
